@@ -4,13 +4,12 @@ Click the square in the top left corner to bring out the menu and go to 'Manage 
 
 ![QuadMenu](https://github.com/YanYas/VLMLDocuments/blob/master/documentation_assets/Installing/1_Comand_Line.png)
 
-A command prompt will open. copy and paste this into the command pronpt:
-> nuget install VLML -version 0.1.6-alpha
-(the image is froma slightly earlier version of the software)
+A command prompt will open. copy and paste this into the command prompt:
+> **nuget install VLML**
 
 ![CMD start](https://github.com/YanYas/VLMLDocuments/blob/master/documentation_assets/Installing/2_Command.png)
 
-It will begin to download the VLML nuget, plus CNTK. CNTK is very large (1.3GB) but it doesn;t require you to install Cuda drivers and so on, that you traditionally need for accelerated computing. So it is very convenient. However this may take a few minutes for the package to install the first time.
+It will begin to download the VLML nuget, plus CNTK. CNTK is very large (1.3GB) but it doesn't require you to install Cuda drivers and so on, that you traditionally need for accelerated computing. So it is very convenient. However this may take a few minutes for the package to install the first time.
 
 ![Nuget Starts installing](https://github.com/YanYas/VLMLDocuments/blob/master/documentation_assets/Installing/2_Command_b.png)
 
